@@ -1,0 +1,7 @@
+{
+  "name": "TexturePlay",
+  "description": "Transformez votre environnement réel en mini-jeux 2D interactifs générés à partir des textures et photos capturées par la caméra, avec multijoueur local et palettes personnalisables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
